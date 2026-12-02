@@ -1,0 +1,13 @@
+sfdc_account_id,account_name,customer_key,region,p_and_p_tier,last_quoted_audience_count,last_quote_date,renewal_date,account_notes
+001Hs00000A1B2CIAV,Acme Retail Co,CK-1001,NA,Tier 2,149800,2026-04-02,2026-08-15,
+001Hs00000A1B2DIAV,Frontier Apparel Group,CK-1002,NA,Tier 2,88905,2026-05-10,2026-09-01,
+001Hs00000A1B2EIAV,Blue Harbor Financial,CK-1003,EMEA,Tier 1,205000,2026-04-20,2026-08-30,
+001Hs00000A1B2FIAV,Northwind Global Holdings,CK-1004,Global,Tier 1,500000,2026-03-15,2026-07-20,Multi-region account; audience historically quoted as a single combined figure across business units.
+001Hs00000A1B2GIAV,Fabrikam Consumer Brands,CK-1005,NA,Tier 3,72000,2026-02-28,2026-07-05,New logo onboarded last quarter; confirm Databricks sync completed.
+001Hs00000A1B2HIAV,Globex Media Group,CK-1006,EMEA,Tier 2,59500,2026-01-18,2026-08-01,
+001Hs00000A1B2IIAV,Initech Digital,CK-1007,NA,Tier 2,8100,2026-01-05,2026-07-25,
+001Hs00000A1B2JIAV,Umbrella CPG,CK-1008,APAC,Tier 1,95000,2026-04-11,2026-08-10,Formerly named Umbrella Household Goods; renamed in Salesforce after Q1 rebrand.
+001Hs00000A1B2KIAV,Wayne Industries,CK-1009,NA,Tier 1,80000,2026-03-01,2026-07-30,Spun off from Wayne Enterprises in Q4 last year; shares legacy Databricks customer key with Wayne Analytics pending data team split.
+001Hs00000A1B2LIAV,Wayne Analytics,CK-1009,NA,Tier 2,75000,2026-03-01,2026-07-30,Spun off from Wayne Enterprises in Q4 last year; shares legacy Databricks customer key with Wayne Industries pending data team split.
+001Hs00000A1B2MIAV,Stark Retail Solutions,CK-1010,NA,Tier 3,44200,2026-05-22,2026-09-10,Tier upgrade pending approval, not yet reflected in P&P system.
+001Hs00000A1B2NIAV,Hooli Consumer Tech,CK-1011,APAC,Tier 1,1150000,2026-04-28,2026-08-22,

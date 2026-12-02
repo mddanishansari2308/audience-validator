@@ -1,0 +1,16 @@
+{
+  "name": "audience-validator",
+  "version": "1.0.0",
+  "description": "Pre-quote audience count validation check",
+  "main": "src/main.js",
+  "scripts": {
+    "check": "node src/main.js",
+    "check-all": "node src/main.js",
+    "test": "node src/testRun.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "license": "UNLICENSED"
+}
